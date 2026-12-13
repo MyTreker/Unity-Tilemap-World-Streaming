@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Effect
+  - UIEffect
+  - Entity
+  - World
+  - Terrain
+  - RTT
+  - UIOverlay
+  - MapCloud
+  - MiniMap
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: BackGround
+    uniqueID: 3035860405
+    locked: 0
+  - name: MapTerrain
+    uniqueID: 2540525621
+    locked: 0
+  - name: MapTerrainDetail
+    uniqueID: 2417340391
+    locked: 0
+  - name: MapEntityLow
+    uniqueID: 4281172869
+    locked: 0
+  - name: MapEntity
+    uniqueID: 310571731
+    locked: 0
+  - name: MapEntityUpper
+    uniqueID: 3289008295
+    locked: 0
+  - name: MapTop
+    uniqueID: 137121459
+    locked: 0
+  - name: UI
+    uniqueID: 2780427937
+    locked: 0
+  - name: UINotice
+    uniqueID: 885053303
+    locked: 0
+  - name: Message
+    uniqueID: 2245990717
+    locked: 0
+  - name: Talking
+    uniqueID: 2466392569
+    locked: 0
+  - name: UIMask
+    uniqueID: 4256515397
+    locked: 0
+  - name: Loading
+    uniqueID: 934676035
+    locked: 0
